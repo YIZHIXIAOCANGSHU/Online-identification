@@ -6,6 +6,8 @@
 - `param-id-real`：实机参数辨识采集。
 - `payload-id-sim`：末端载荷辨识仿真。
 
+This repository investigates online parameter and payload identification for a robotic arm, with emphasis on simple movements that produce usable identification results.
+
 ## 快速开始
 
 ```bash
